@@ -10,9 +10,7 @@ App leve para Windows que normaliza o áudio e gera legendas `.srt` para seus Re
 - **💬 Gerar legenda (.srt):** transcreve em português com Whisper, sincronizado palavra por palavra.
 - Os arquivos gerados vão para a pasta **Downloads**.
 
-| Claro | Escuro |
-|---|---|
-| ![Tela](docs/images/screenshot.png) | ![Tela](docs/images/screenshot.png) |
+![Tela do app](docs/images/screenshot.png)
 
 **Download:** [última versão](../../releases/latest) (versão portable, sem instalação).
 
